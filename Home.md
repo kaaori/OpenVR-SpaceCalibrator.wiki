@@ -6,6 +6,6 @@ This is **experimental software** and may not work for your setup. It's well-tes
 
 Table of Contents:
 * [[Setup]]
+* [Calibration Steps](Setup#calibration)
 * [[Troubleshooting]]
 * [[Compiling]]
-* [Calibration Steps](Setup#calibration)

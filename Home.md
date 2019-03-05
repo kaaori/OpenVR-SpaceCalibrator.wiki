@@ -8,4 +8,4 @@ Table of Contents:
 * [[Setup]]
 * [Calibration Steps](Setup#calibration)
 * [[Troubleshooting]]
-* [[Compiling]]
+* [Compiling (for developers)](Compiling)

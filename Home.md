@@ -8,4 +8,4 @@ Table of Contents:
 * [[Setup]]
 * [[Troubleshooting]]
 * [[Compiling]]
-* [Calibration steps](OpenVR-SpaceCalibrator/wiki/Setup#calibration)
+* [Setup](#calibration)

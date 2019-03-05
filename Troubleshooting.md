@@ -1,5 +1,7 @@
 # Space Calibrator FAQ
 
+If any of the below cannot solve your issue, please join this Discord: https://discord.gg/m7g2Wyj
+
 # What do I need?
 ================================
 
